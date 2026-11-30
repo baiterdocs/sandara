@@ -1,4 +1,4 @@
-# Sandara: indicaciones de trabajo
+# Sandara: indicaciones del 30 de noviembre de 2026
 
 > Actualizado el 30-nov-2026. Reúne en un solo lugar las indicaciones para diseñar, escribir y publicar en nombre de Sandara.
 > Para el detalle, ver `MARCA.md` (marca y color), `DESIGN.md` (sistema visual) y `PRODUCT.md` (negocio y clienta).
