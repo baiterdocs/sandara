@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-11-20T22:08:53.610Z",
         "reason": "Intencional: el eyebrow «Nueva colección» reproduce la portada de referencia que el usuario mostró en su captura; el diseño del usuario lo incluye"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "sim-intuitivo/index.html"
+        ],
+        "createdAt": "2026-11-21T05:18:57.785Z",
+        "reason": "user confirmed: Luis pidió conservar el fondo crema («conserva la selección de fotos actuales con fondo crema»)"
       }
     ]
   }

@@ -28,3 +28,18 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #SITE_HEADER#SITE_HEADER a:focus-visible,#SITE_HEADER#SITE_HEADER button:focus-visible{outline:2px solid #0a0a0a!important;outline-offset:2px!important}
 </style>
+
+<style>
+/* Wix ya muestra la franja nativa cuando están presentes los cuatro textos. */
+#SITE_FOOTER:has(#comp-mwpx0nzm):has(#comp-mwpwzf3e):has(#comp-mwpwvwkr):has(#comp-mwpx31dh) {
+  padding-top: 0 !important;
+}
+#SITE_FOOTER:has(#comp-mwpx0nzm):has(#comp-mwpwzf3e):has(#comp-mwpwvwkr):has(#comp-mwpx31dh)::before,
+#SITE_FOOTER:has(#comp-mwpx0nzm):has(#comp-mwpwzf3e):has(#comp-mwpwvwkr):has(#comp-mwpx31dh) #sdr-confianza {
+  display: none !important;
+}
+
+#SITE_HEADER :is(#comp-mwpwrhm8, #comp-mwpi68gn) {
+  display: none !important;
+}
+</style>

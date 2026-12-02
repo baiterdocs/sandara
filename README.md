@@ -74,6 +74,14 @@ cd sandara
 ```
 
 ```bash
+npm install
+```
+
+El proyecto no tiene dependencias externas: `npm install` solo prepara los scripts (`npm run preview`, `npm test`, `npm run sim:intuitivo`, etc.). Necesitas Node.js 18 o más y `python3`.
+
+Para trabajar con Codex:
+
+```bash
 npm install -g @openai/codex
 ```
 
@@ -90,23 +98,23 @@ Codex lee el contexto del proyecto desde la carpeta en la que lo abres. Empieza 
 Desde la carpeta del repositorio:
 
 ```bash
-node scripts/preview.cjs
+npm run preview
 ```
 
 Abre `http://localhost:8765/index_simulacion.html` (o `inicio.html`, `coleccion.html`, `atelier.html`, `ayuda.html`).
 
-Para las variantes de simulación, cada una tiene su propio servidor (definido en `.claude/launch.json`):
+Cada variante de simulación tiene su propio servidor:
 
 ```bash
-python3 -m http.server 8794 --bind 127.0.0.1 --directory sim-intuitivo
+npm run sim:intuitivo
 ```
 
-Luego abre `http://127.0.0.1:8794`. Los puertos 8790, 8791 y 8792 sirven `sim-anise`, `sim-anise-v1` y `sim-anise-crema`.
+Luego abre `http://127.0.0.1:8794`. Las otras variantes son `npm run sim:anise` (puerto 8790), `npm run sim:anise-v1` (8791) y `npm run sim:anise-crema` (8792).
 
 ## Pruebas
 
 ```bash
-node tests/regresiones.cjs
+npm test
 ```
 
 Las pruebas revisan la lógica de compra en `wix/backend/compra-rapida.web.js`. No sustituyen la prueba real en Wix.
